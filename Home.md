@@ -28,8 +28,8 @@ https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
 
 ###Tools
 [Ember Inspector (Chrome)](https://chrome.google.com/webstore/detail/emberinspector/bmdblncegkenkacieihfhpjfppoconhi?hl=en)<br/>
-[Ember Inspector (Firefox)](https://addons.mozilla.org/en-US/firefox/addon/ember-inspector/)
-[emblemjs.com - Templating alternative for Handlebars.js]http://emblemjs.com/
+[Ember Inspector (Firefox)](https://addons.mozilla.org/en-US/firefox/addon/ember-inspector/)<br/>
+[emblemjs.com - Templating alternative for Handlebars.js](http://emblemjs.com/)
 
 ###Links
 
