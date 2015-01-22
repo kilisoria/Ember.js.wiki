@@ -20,6 +20,42 @@
 http://emberjs.com/guides Where you coud find the details for each key/ topic.
 
 ###Quick Notes
+**OBJECT** 
+* Classes & Instances 
+* Computed Properties 
+* Observers 
+* Binding <br/>
+
+**APPLICATION**
+* Main <br/>
+
+**TEMPLATES**
+* Template
+* Handlebars
+* Conditionals
+* List
+* Binding Attribute
+* Link
+* Action
+* Input Helper
+* Development Helper
+* Rendering Helper
+* Custom Helper
+<br/>
+**ROUTING**<br/>
+
+**COMPONENTS** <br/>
+
+**CONTROLLERS**<br/>
+
+**MODELS**<br/>
+
+**VIEWS**<br/>
+
+**ENUMERABLES** <br/>
+
+**TESTING**<br/>
+
 
 ###Starter kit
 https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
@@ -49,8 +85,6 @@ Instant Ember.js Application Development How-to
 
 ##Forum
 [http://discuss.emberjs.com/](http://discuss.emberjs.com/)
-
-
 
 
 
