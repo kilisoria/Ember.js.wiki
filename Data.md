@@ -103,7 +103,7 @@ http://emberjs.com/guides Where you coud find the details for each key/ topic.
   * `{{debugger}}`
   * `templateContext/ typeOfTemplateContext`
 * Rendering Helper
-  * `{{partial}} ` <br/>
+  * `{{partial}} `
     `<script type="text/x-handlebars" data-template-name='_author'>
        Written by {{author.firstName}} {{author.lastName}}
       </script>
@@ -112,7 +112,19 @@ http://emberjs.com/guides Where you coud find the details for each key/ topic.
       <div>{{body}}</div>
       {{partial "author"}}
       </script>`
-   * 
+   * `{{view}}` 
+     `<script type="text/x-handlebars" data-template-name='author'>
+            Written by {{view.fullName}}
+       </script>
+       <script type="text/x-handlebars" data-template-name='post'>
+          <h1>{{title}}</h1>
+          <div>{{body}}</div>
+          {{view "author"}}
+        </script>`
+     * `{{render}}` Two parameters<br>
+        * The first parameter describes the context to be setup.
+        * The optional second parameter is a model, which will be passed to the controller if provided.
+
 
 
 
