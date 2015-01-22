@@ -7,7 +7,7 @@
 * SPA Framework to create web applications.
 * Use the MVC Pattern.
 * Follow Conventions.
-* URL/ URI Semantic.
+* URL/ URI Semantic. Heavy emphasis on it.
 
 ###Keys
 * Handlebars templates.
@@ -37,7 +37,8 @@ http://emberwatch.com/<br/>
 http://www.toptal.com/javascript/a-step-by-step-guide-to-building-your-first-ember-js-app<br/>
 http://bigemployee.com/9-things-you-should-know-before-starting-your-next-ember-js-and-ember-data-application/<br/>
 https://kerricklong.com/articles/why-ember-js-rocks.html<br/>
-http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting
+http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting<br/>
+http://code418.com/blog/2012/03/08/useful-emberjs-functions/
 
 ###Social Network/ Blogs
 
