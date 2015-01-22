@@ -51,8 +51,8 @@ http://code418.com/blog/2012/03/08/useful-emberjs-functions/ <br/>
 http://tomdale.net/<br/>
 
 ###Books
-Larger Cover Building Web Apps with Ember.js <br/>
-Instant Ember.js Application Development How-to
+* Larger Cover Building Web Apps with Ember.js <br/>
+* Instant Ember.js Application Development How-to
 
 ###Forum
 [http://discuss.emberjs.com/](http://discuss.emberjs.com/)
