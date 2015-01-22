@@ -53,6 +53,7 @@ http://tomdale.net/<br/>
 ###Books
 * Larger Cover Building Web Apps with Ember.js <br/>
 * Instant Ember.js Application Development How-to
+_(I have PDF versions, let me know if you want these)_
 
 ###Forum
 [http://discuss.emberjs.com/](http://discuss.emberjs.com/)
