@@ -20,6 +20,9 @@
 http://emberjs.com/guides Where you coud find the details for each key/ topic.
 
 ###Quick Notes
+
+[Notes](https://github.com/kilisoria/Ember.js/wiki/Data/Notes)
+
 **OBJECT** 
 * Classes & Instances
    * Simple way to create one =>  `Ember.Object.create({});`
