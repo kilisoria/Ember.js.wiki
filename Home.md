@@ -36,11 +36,13 @@ https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
 
 [Ember in Action](https://www.youtube.com/watch?v=0Rf4mLUxW-g&index=17&list=PLRhpy7_SzbDdRQdAfUw5Otqzf72CKkvgj) <br/>
 http://emberwatch.com/<br/>
+http://ember.vicramon.com/ <br/>
 http://www.toptal.com/javascript/a-step-by-step-guide-to-building-your-first-ember-js-app<br/>
 http://bigemployee.com/9-things-you-should-know-before-starting-your-next-ember-js-and-ember-data-application/<br/>
 https://kerricklong.com/articles/why-ember-js-rocks.html<br/>
 http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting<br/>
-http://code418.com/blog/2012/03/08/useful-emberjs-functions/
+http://code418.com/blog/2012/03/08/useful-emberjs-functions/ <br/>
+
 
 ###Social Network/ Blogs
 
