@@ -102,13 +102,13 @@
      * `{{render}}` Two parameters<br>
         * The first parameter describes the context to be setup.
         * The optional second parameter is a model, which will be passed to the controller if provided.
-
-
-
-
- 
 * Custom Helper
-<br/>
+    * `Ember.Handlebars.helper('highlight', function(value, options) {
+           var escaped = Handlebars.Utils.escapeExpression(value);
+          return new Ember.Handlebars.SafeString('<span class="highlight">' + escaped + '</span>');
+       });`
+      `{{highlight name}}` <br/>
+
 **ROUTING**<br/>
 
 **COMPONENTS** <br/>
