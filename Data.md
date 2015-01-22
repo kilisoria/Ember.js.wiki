@@ -95,9 +95,28 @@ http://emberjs.com/guides Where you coud find the details for each key/ topic.
   * Stopping event Propagation `bubbles=false <button {{action 'close' bubbles=false}}>✗</button>`   
   * Specifying `target <button {{action "select" post target=view}}>✓</button>`
 * Input Helper
-  * 
+  * `{{input value="http://www.facebook.com"}}`
+  * `{{input type="checkbox" name="isAdmin" checked=isAdmin}}`
+  * `{{textarea value=name cols="80" rows="6"}}` 
 * Development Helper
+  * `{{log}}`
+  * `{{debugger}}`
+  * `templateContext/ typeOfTemplateContext`
 * Rendering Helper
+  * `{{partial}} ` <br/>
+    `<script type="text/x-handlebars" data-template-name='_author'>
+       Written by {{author.firstName}} {{author.lastName}}
+      </script>
+      <script type="text/x-handlebars" data-template-name='post'>
+      <h1>{{title}}</h1>
+      <div>{{body}}</div>
+      {{partial "author"}}
+      </script>`
+   * 
+
+
+
+ 
 * Custom Helper
 <br/>
 **ROUTING**<br/>
