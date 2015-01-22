@@ -22,7 +22,7 @@ http://emberjs.com/guides Where you coud find the details for each key/ topic.
 
 ###Quick Notes
 
-[Details](https://github.com/kilisoria/Ember.js/wiki/Notes)
+[See the details](https://github.com/kilisoria/Ember.js/wiki/Notes)
 
 ###Starter kit
 https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
@@ -54,5 +54,8 @@ http://tomdale.net/<br/>
 Larger Cover Building Web Apps with Ember.js <br/>
 Instant Ember.js Application Development How-to
 
-##Forum
+###Forum
 [http://discuss.emberjs.com/](http://discuss.emberjs.com/)
+
+###Testing
+[Cucumber](http://trianglegrrl.github.io/ember-cucumber-pres/#/)
