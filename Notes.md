@@ -129,7 +129,18 @@
 **MODELS**<br/>
 
 **VIEWS**<br/>
+* You can think of a view as a wrapper for a template.
+* It contains all the javascript you might want to execute on the template and manages the logic around attributes and class names.
+* View Hooks
+* Computed Aliases
+  `App.UserView = Ember.View.extend({
 
+  willInsertElement: function() {  },
+
+  didInsertElement: function() {  },
+
+  willDestroyElement: function() {  }
+   })`
 **ENUMERABLES** <br/>
 
 **TESTING**<br/>
