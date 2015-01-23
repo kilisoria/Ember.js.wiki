@@ -42,7 +42,8 @@ http://bigemployee.com/9-things-you-should-know-before-starting-your-next-ember-
 https://kerricklong.com/articles/why-ember-js-rocks.html<br/>
 http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting<br/>
 http://code418.com/blog/2012/03/08/useful-emberjs-functions/ <br/>
-
+http://www.smashingmagazine.com/2013/11/07/an-in-depth-introduction-to-ember-js/ <br/>
+http://williamhart.info/an-emberjs-beginners-tutorial.html <br/>
 
 ###Social Network/ Blogs
 
@@ -64,3 +65,4 @@ _(I have PDF versions, let me know if you want these)_
 ###GitHub
 [https://github.com/emberjs/ember.js] (https://github.com/emberjs/ember.js) <br/>
 [https://github.com/emberjs/data] (https://github.com/emberjs/data)<br/>
+https://github.com/interline/ember-skeleton <br/>
