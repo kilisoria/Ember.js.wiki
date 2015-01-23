@@ -1,6 +1,6 @@
 ![](http://emberjs.com/images/about/ember-productivity-sm.png)
 
-**ember.js**
+[http://emberjs.com/](http://emberjs.com/)
 
 ### Main Concepts
 
