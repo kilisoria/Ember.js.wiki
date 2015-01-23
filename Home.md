@@ -19,7 +19,7 @@
 * Route.
   * Route Hooks.
 * Controller.
-
+  * ObjectController, ArrayController and Controller.
 
 http://emberjs.com/guides Where you coud find the details for each key/ topic.
 
