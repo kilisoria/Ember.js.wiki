@@ -116,15 +116,15 @@
 **CONTROLLERS**<br/>
 *  All setup work for a controller should be done in the route.
 * Mixins
-  `// app/assets/javascripts/mixins/excited.js
-App.Excited = Ember.Mixin.create({
-  levelOfExcitement: "I'm so freaking excited right now!!!"
-})
+  * `// app/assets/javascripts/mixins/excited.js
+       App.Tested = Ember.Mixin.create({
+           test: "simple test!!!"
+      })
 
-// app/assets/javascripts/controllers/user.js
-App.UserController = Ember.ObjectController.extend(App.Excited, {
-  // your controller code
-})`
+     // app/assets/javascripts/controllers/user.js
+     App.UserController = Ember.ObjectController.extend(App.Tested, {
+      // your controller code
+    })`
 <br/>
 **MODELS**<br/>
 
