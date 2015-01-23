@@ -12,16 +12,12 @@
 
 ###Keys
 * Handlebars templates.
-* Router.
-   * Ember Object Flow.
+* Router.   
 * Route.
-  * Route Hooks.
 * Components/ Helpers.
 * Models.
 * View.
-  * View Hooks.
 * Controller.
-  * ObjectController, ArrayController and Controller.
 
 ###Guides
 [http://emberjs.com/guides](http://emberjs.com/guides)  Where you coud find the details for each key/ topic.<br/>
