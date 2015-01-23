@@ -14,10 +14,12 @@
 * Handlebars templates.
 * Router.
    * Ember Object Flow.
-* Components/ Helpers.
-* Models.
 * Route.
   * Route Hooks.
+* Components/ Helpers.
+* Models.
+* View.
+  * View Hooks.
 * Controller.
   * ObjectController, ArrayController and Controller.
 
