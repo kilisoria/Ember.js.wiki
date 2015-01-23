@@ -134,13 +134,10 @@
 * View Hooks
 * Computed Aliases
   `App.UserView = Ember.View.extend({
-
-  willInsertElement: function() {  },
-
-  didInsertElement: function() {  },
-
-  willDestroyElement: function() {  }
-   })`
+    willInsertElement: function() {  },
+     didInsertElement: function() {  },
+     willDestroyElement: function() {  }
+    })`
 **ENUMERABLES** <br/>
 
 **TESTING**<br/>
