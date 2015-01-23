@@ -29,7 +29,8 @@ https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
 [Ember Inspector (Chrome)](https://chrome.google.com/webstore/detail/emberinspector/bmdblncegkenkacieihfhpjfppoconhi?hl=en)<br/>
 [Ember Inspector (Firefox)](https://addons.mozilla.org/en-US/firefox/addon/ember-inspector/)<br/>
 [emblemjs.com - Templating alternative for Handlebars.js](http://emblemjs.com/)
-
+[Ember CLI is an Ember.js command line utility](http://www.ember-cli.com/)
+ 
 ###Links
 
 [Ember in Action](https://www.youtube.com/watch?v=0Rf4mLUxW-g&index=17&list=PLRhpy7_SzbDdRQdAfUw5Otqzf72CKkvgj) <br/>
