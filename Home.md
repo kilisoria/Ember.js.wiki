@@ -12,8 +12,7 @@
 
 ###Keys
 * Handlebars templates.
-* Router.   
-* Route.
+* Router/ Route.
 * Components/ Helpers.
 * Models.
 * View.
@@ -62,5 +61,5 @@ _(I have PDF versions, let me know if you want these)_
 [Cucumber](http://trianglegrrl.github.io/ember-cucumber-pres/#/)
 
 ###GitHub
-[https://github.com/emberjs/ember.js] (https://github.com/emberjs/ember.js)
+[https://github.com/emberjs/ember.js] (https://github.com/emberjs/ember.js) <br/>
 [https://github.com/emberjs/data] (https://github.com/emberjs/data)<br/>
