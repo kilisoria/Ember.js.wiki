@@ -1,7 +1,6 @@
 ![](http://emberjs.com/images/about/ember-productivity-sm.png)
 
 [http://emberjs.com/](http://emberjs.com/)
-[https://github.com/emberjs/data] (https://github.com/emberjs/data)
 
 ### Main Concepts
 
@@ -64,3 +63,6 @@ _(I have PDF versions, let me know if you want these)_
 
 ###Testing
 [Cucumber](http://trianglegrrl.github.io/ember-cucumber-pres/#/)
+
+###GitHub
+[https://github.com/emberjs/data] (https://github.com/emberjs/data)<br/>
