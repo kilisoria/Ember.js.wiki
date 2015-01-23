@@ -23,7 +23,7 @@
 
 http://emberjs.com/guides Where you coud find the details for each key/ topic.
 
-###Quick Notes
+###Guides -Notes
 
 [See the details](https://github.com/kilisoria/Ember.js/wiki/Notes)
 
