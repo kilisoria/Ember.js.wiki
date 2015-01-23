@@ -23,11 +23,9 @@
 * Controller.
   * ObjectController, ArrayController and Controller.
 
-http://emberjs.com/guides Where you coud find the details for each key/ topic.
-
 ###Guides
-http://emberjs.com/guides<br/>
-[See the notes about it](https://github.com/kilisoria/Ember.js/wiki/Notes)
+[http://emberjs.com/guides](http://emberjs.com/guides)  Where you coud find the details for each key/ topic.<br/>
+[See the notes about it.](https://github.com/kilisoria/Ember.js/wiki/Notes)
 
 ###Starter kit
 https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
