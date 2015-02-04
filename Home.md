@@ -33,6 +33,7 @@ https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
  
 ###Links
 
+Kit<br/>
 [Ember in Action](https://www.youtube.com/watch?v=0Rf4mLUxW-g&index=17&list=PLRhpy7_SzbDdRQdAfUw5Otqzf72CKkvgj) <br/>
 http://emberwatch.com/<br/>
 http://ember.vicramon.com/ <br/>
@@ -44,6 +45,9 @@ http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting<br/>
 http://code418.com/blog/2012/03/08/useful-emberjs-functions/ <br/>
 http://www.smashingmagazine.com/2013/11/07/an-in-depth-introduction-to-ember-js/ <br/>
 http://williamhart.info/an-emberjs-beginners-tutorial.html <br/>
+
+Cli<br/>
+http://cball.me/organize-your-ember-app-with-pods/ <br/>
 
 ###Social Network/ Blogs
 
