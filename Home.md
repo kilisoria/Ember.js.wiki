@@ -60,6 +60,7 @@ _(I have PDF versions, let me know if you want these)_
 [http://discuss.emberjs.com/](http://discuss.emberjs.com/)
 
 ###Testing
+[QUnit](http://emberjs.com/guides/testing/)
 [Cucumber](http://trianglegrrl.github.io/ember-cucumber-pres/#/)
 
 ###GitHub
