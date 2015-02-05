@@ -41,11 +41,11 @@ http://www.ember-cli.com/
 [Building Apps with Ember (a postmortem) - Tutorial] (http://blog.embed.ly/post/56537323314/building-apps-with-ember-a-postmortem) <br/>
 [step-by-step-guide-to-building-your-first-ember-js - Tutorial](http://www.toptal.com/javascript/a-step-by-step-guide-to-building-your-first-ember-js-app)<br/>
 [9 things you should know before starting your next ember Application - Tutorial](http://bigemployee.com/9-things-you-should-know-before-starting-your-next-ember-js-and-ember-data-application/)<br/>
-[why-ember?](https://kerricklong.com/articles/why-ember-js-rocks.html)<br/>
-http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting<br/>
-http://code418.com/blog/2012/03/08/useful-emberjs-functions/ <br/>
-http://www.smashingmagazine.com/2013/11/07/an-in-depth-introduction-to-ember-js/ <br/>
-http://williamhart.info/an-emberjs-beginners-tutorial.html <br/>
+[why-ember? - Art](https://kerricklong.com/articles/why-ember-js-rocks.html)<br/>
+[Ember - Routing - Art](http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting)<br/>
+[Useful functions] (http://code418.com/blog/2012/03/08/useful-emberjs-functions/) <br/>
+[Introduction to Ember.js](http://www.smashingmagazine.com/2013/11/07/an-in-depth-introduction-to-ember-js/) <br/>
+[Beginners - Tutorial] (http://williamhart.info/an-emberjs-beginners-tutorial.html) <br/>
 
 Cli<br/>
 http://cball.me/organize-your-ember-app-with-pods/ <br/>
