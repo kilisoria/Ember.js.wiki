@@ -51,7 +51,7 @@ http://williamhart.info/an-emberjs-beginners-tutorial.html <br/>
 
 Cli<br/>
 http://cball.me/organize-your-ember-app-with-pods/ <br/>
-[@TODO MVC using Cli] http://www.ember-cli.com/<br/>
+[TODO MVC using Ember Cli] (http://www.ember-cli.com/)<br/>
 
 ###Social Network/ Blogs
 
