@@ -25,6 +25,9 @@
 ###Starter kit
 https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
 
+###CLI (Command Line interface)
+http://www.ember-cli.com/
+
 ###Tools
 [Ember Inspector (Chrome)](https://chrome.google.com/webstore/detail/emberinspector/bmdblncegkenkacieihfhpjfppoconhi?hl=en)<br/>
 [Ember Inspector (Firefox)](https://addons.mozilla.org/en-US/firefox/addon/ember-inspector/)<br/>
@@ -48,6 +51,7 @@ http://williamhart.info/an-emberjs-beginners-tutorial.html <br/>
 
 Cli<br/>
 http://cball.me/organize-your-ember-app-with-pods/ <br/>
+[@TODO MVC using Cli] http://www.ember-cli.com/<br/>
 
 ###Social Network/ Blogs
 
