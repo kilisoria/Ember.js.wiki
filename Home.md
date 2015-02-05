@@ -32,7 +32,6 @@ http://www.ember-cli.com/
 [Ember Inspector (Chrome)](https://chrome.google.com/webstore/detail/emberinspector/bmdblncegkenkacieihfhpjfppoconhi?hl=en)<br/>
 [Ember Inspector (Firefox)](https://addons.mozilla.org/en-US/firefox/addon/ember-inspector/)<br/>
 [emblemjs.com - Templating alternative for Handlebars.js](http://emblemjs.com/) <br/>
-[Ember CLI is an Ember.js command line utility](http://www.ember-cli.com/)
  
 ###Links
 
