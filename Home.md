@@ -36,8 +36,8 @@ http://www.ember-cli.com/
 ###Links
 
 [Ember in Action - Video](https://www.youtube.com/watch?v=0Rf4mLUxW-g&index=17&list=PLRhpy7_SzbDdRQdAfUw5Otqzf72CKkvgj) <br/>
-[emberwatch - Lot of stuff about it.](http://emberwatch.com/)<br/>
-[Introduction to Ember.js](http://www.smashingmagazine.com/2013/11/07/an-in-depth-introduction-to-ember-js/) <br/>
+[emberwatch - Lot of stuff about it - Web](http://emberwatch.com/)<br/>
+[Introduction to Ember.js - Art](http://www.smashingmagazine.com/2013/11/07/an-in-depth-introduction-to-ember-js/) <br/>
 [Beginners - Tutorial] (http://williamhart.info/an-emberjs-beginners-tutorial.html) <br/>
 [vicramon - Tutorial](http://ember.vicramon.com/)<br/>
 [Building Apps with Ember (a postmortem) - Tutorial] (http://blog.embed.ly/post/56537323314/building-apps-with-ember-a-postmortem) <br/>
