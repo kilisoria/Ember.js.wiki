@@ -38,8 +38,8 @@ http://www.ember-cli.com/
 [Ember in Action - Video](https://www.youtube.com/watch?v=0Rf4mLUxW-g&index=17&list=PLRhpy7_SzbDdRQdAfUw5Otqzf72CKkvgj) <br/>
 [emberwatch - Lot of stuff about it.](http://emberwatch.com/)<br/>
 [vicramon - Tutorial](http://ember.vicramon.com/)<br/>
-http://blog.embed.ly/post/56537323314/building-apps-with-ember-a-postmortem <br/>
-http://www.toptal.com/javascript/a-step-by-step-guide-to-building-your-first-ember-js-app<br/>
+[Building Apps with Ember (a postmortem) - Tutorial] (http://blog.embed.ly/post/56537323314/building-apps-with-ember-a-postmortem) <br/>
+[step-by-step-guide-to-building-your-first-ember-js](http://www.toptal.com/javascript/a-step-by-step-guide-to-building-your-first-ember-js-app)<br/>
 http://bigemployee.com/9-things-you-should-know-before-starting-your-next-ember-js-and-ember-data-application/<br/>
 https://kerricklong.com/articles/why-ember-js-rocks.html<br/>
 http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting<br/>
@@ -71,5 +71,6 @@ _(I have PDF versions, let me know if you want these)_
 
 ###GitHub
 [https://github.com/emberjs/ember.js] (https://github.com/emberjs/ember.js) <br/>
+[https://github.com/ember-cli/ember-cli] (https://github.com/ember-cli/ember-cli) <br/>
 [https://github.com/emberjs/data] (https://github.com/emberjs/data)<br/>
 https://github.com/interline/ember-skeleton <br/>
