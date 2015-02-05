@@ -37,7 +37,7 @@ http://www.ember-cli.com/
 
 [Ember in Action - Video](https://www.youtube.com/watch?v=0Rf4mLUxW-g&index=17&list=PLRhpy7_SzbDdRQdAfUw5Otqzf72CKkvgj) <br/>
 [emberwatch - Lot of stuff about it.](http://emberwatch.com/)<br/>
-http://ember.vicramon.com/ <br/>
+[vicramon - Tutorial](http://ember.vicramon.com/)<br/>
 http://blog.embed.ly/post/56537323314/building-apps-with-ember-a-postmortem <br/>
 http://www.toptal.com/javascript/a-step-by-step-guide-to-building-your-first-ember-js-app<br/>
 http://bigemployee.com/9-things-you-should-know-before-starting-your-next-ember-js-and-ember-data-application/<br/>
