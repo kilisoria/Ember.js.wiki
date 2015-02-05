@@ -45,12 +45,15 @@ http://www.ember-cli.com/
 [9 things you should know before starting your next ember Application - Tutorial](http://bigemployee.com/9-things-you-should-know-before-starting-your-next-ember-js-and-ember-data-application/)<br/>
 [why Ember rocks?- Art](https://kerricklong.com/articles/why-ember-js-rocks.html)<br/>
 [Ember - Routing - Art](http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting)<br/>
+[Ember -Object - Art] (http://www.cerebris.com/blog/2012/03/06/understanding-ember-object/)
 [Useful functions] (http://code418.com/blog/2012/03/08/useful-emberjs-functions/) <br/>
 
 
 Cli<br/>
-http://cball.me/organize-your-ember-app-with-pods/ <br/>
-[TODO MVC using Ember Cli] (http://www.ember-cli.com/)<br/>
+[TODO MVC using Ember Cli - Video] (http://www.ember-cli.com/)<br/>
+[PODS - Art](http://cball.me/organize-your-ember-app-with-pods/) <br/>
+[Building a blog 1/2] (https://www.youtube.com/watch?v=vLXGKNA4P_g) <br/>
+[Building a blog 2/2] (https://www.youtube.com/watch?v=eV6JRW6gOyI) <br/>
 
 ###Social Network/ Blogs
 
