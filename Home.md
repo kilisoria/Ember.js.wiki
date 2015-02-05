@@ -45,7 +45,8 @@ http://www.ember-cli.com/
 [9 things you should know before starting your next ember Application - Tutorial](http://bigemployee.com/9-things-you-should-know-before-starting-your-next-ember-js-and-ember-data-application/)<br/>
 [why Ember rocks?- Art](https://kerricklong.com/articles/why-ember-js-rocks.html)<br/>
 [Ember - Routing - Art](http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting)<br/>
-[Ember -Object - Art] (http://www.cerebris.com/blog/2012/03/06/understanding-ember-object/)
+[Ember - Object - Art] (http://www.cerebris.com/blog/2012/03/06/understanding-ember-object/) <br/>
+[Ember - Tricks - Video](https://www.youtube.com/watch?v=kBhGXX4zbXw) <br/>
 [Useful functions] (http://code418.com/blog/2012/03/08/useful-emberjs-functions/) <br/>
 
 
@@ -60,6 +61,7 @@ Cli<br/>
 [@emberjs](https://twitter.com/emberjs)<br/>
 [@tomdale](https://twitter.com/tomdale)<br/>
 http://tomdale.net/<br/>
+http://blog.abuiles.com/<br/>
 
 ###Books
 * Larger Cover Building Web Apps with Ember.js <br/>
