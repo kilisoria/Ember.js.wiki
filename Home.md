@@ -80,3 +80,4 @@ _(I have PDF versions, let me know if you want these)_
 [https://github.com/ember-cli/ember-cli] (https://github.com/ember-cli/ember-cli) <br/>
 [https://github.com/emberjs/data] (https://github.com/emberjs/data)<br/>
 https://github.com/interline/ember-skeleton <br/>
+https://github.com/firebase/emberfire <br/>
