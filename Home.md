@@ -28,8 +28,9 @@ https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
 ###CLI (Command Line interface)
 http://www.ember-cli.com/
 
-(Addons)
+(Addons)<br/>
 [ember-intl] (http://yahooeng.tumblr.com/post/110812216531/announcing-ember-intl-format-js-support-for-ember)
+[ember-cli-table] (https://www.npmjs.com/package/ember-cli-table)
 
 ###Tools
 [Ember Inspector (Chrome)](https://chrome.google.com/webstore/detail/emberinspector/bmdblncegkenkacieihfhpjfppoconhi?hl=en)<br/>
