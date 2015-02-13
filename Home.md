@@ -4,7 +4,7 @@
 
 ### Main Concepts
 
-* SPA Framework to create web applications. It gives you an organized structure, conventions, and built-in ways to do some of the hard things.
+* Web Application Framework, It gives you an organized structure, conventions, and built-in ways to do some of the hard things.
 * Build complex front-end applications.
 * Use the MVC Pattern.
 * Follow Conventions and Logical Code Organization.
