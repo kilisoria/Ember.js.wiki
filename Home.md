@@ -48,9 +48,10 @@ http://www.ember-cli.com/
 [step-by-step-guide-to-building-your-first-ember-js - Tutorial](http://www.toptal.com/javascript/a-step-by-step-guide-to-building-your-first-ember-js-app)<br/>
 [9 things you should know before starting your next ember Application - Tutorial](http://bigemployee.com/9-things-you-should-know-before-starting-your-next-ember-js-and-ember-data-application/)<br/>
 [why Ember rocks?- Art](https://kerricklong.com/articles/why-ember-js-rocks.html)<br/>
-[Ember - Routing - Art](http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting)<br/>
-[Ember - Object - Art] (http://www.cerebris.com/blog/2012/03/06/understanding-ember-object/) <br/>
-[Ember - Tricks - Video](https://www.youtube.com/watch?v=kBhGXX4zbXw) <br/>
+[Computed Property] (http://reefpoints.dockyard.com/2013/09/04/computed_properties_in_ember_js.html) <br/>
+[Routing - Art](http://hashrocket.com/blog/posts/ember-routing-the-when-and-why-of-nesting)<br/>
+[Object - Art] (http://www.cerebris.com/blog/2012/03/06/understanding-ember-object/) <br/>
+[Tricks - Video](https://www.youtube.com/watch?v=kBhGXX4zbXw) <br/>
 [Useful functions] (http://code418.com/blog/2012/03/08/useful-emberjs-functions/) <br/>
 
 
