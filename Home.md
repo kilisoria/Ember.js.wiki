@@ -29,6 +29,7 @@ https://github.com/emberjs/starter-kit/archive/v1.9.1.zip
 http://www.ember-cli.com/
 
 (Addons)<br/>
+[Main search] (http://www.emberaddons.com/)<br/>
 [ember-intl] (http://yahooeng.tumblr.com/post/110812216531/announcing-ember-intl-format-js-support-for-ember) <br/>
 [ember-cli-table] (https://www.npmjs.com/package/ember-cli-table)
 
