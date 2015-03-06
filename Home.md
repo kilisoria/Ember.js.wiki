@@ -62,8 +62,11 @@ Cli<br/>
 [Building a blog 2/2] (https://www.youtube.com/watch?v=eV6JRW6gOyI) <br/>
 
 HTMLBars<br/>
-http://talks.erikbryn.com/htmlbars/#/
-http://voidcanvas.com/what-is-htmlbars-and-how-its-better-than-handlebars/
+http://talks.erikbryn.com/htmlbars/#/<br/>
+http://voidcanvas.com/what-is-htmlbars-and-how-its-better-than-handlebars/ <br/>
+
+EmberConf<br/>
+[#emberconf-2015 - Summary](https://github.com/poteto/emberconf-2015?utm_content=bufferd5cbf&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer) <br/>
 
 ###Social Network/ Blogs
 
