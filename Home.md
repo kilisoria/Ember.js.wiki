@@ -4,9 +4,8 @@
 
 ### Main Concepts
 
-* Web Application Framework, It gives you an organized structure, conventions, and built-in ways to do some of the hard things.
+* Client Side Application Framework, It gives you an organized structure, conventions, and built-in ways to do some of the hard things.
 * Build complex front-end applications.
-* Use the MVC Pattern.
 * Follow Conventions and Logical Code Organization.
 * URL/ URI Semantic. Heavy emphasis on it.
 
@@ -55,12 +54,16 @@ http://www.ember-cli.com/
 [Tricks - Video](https://www.youtube.com/watch?v=kBhGXX4zbXw) <br/>
 [Useful functions] (http://code418.com/blog/2012/03/08/useful-emberjs-functions/) <br/>
 
-
 Cli<br/>
+[Introduction] (https://www.airpair.com/javascript/emberjs-using-ember-cli)
 [TODO MVC using Ember Cli - Video] (http://www.ember-cli.com/)<br/>
 [PODS - Art](http://cball.me/organize-your-ember-app-with-pods/) <br/>
 [Building a blog 1/2] (https://www.youtube.com/watch?v=vLXGKNA4P_g) <br/>
 [Building a blog 2/2] (https://www.youtube.com/watch?v=eV6JRW6gOyI) <br/>
+
+HTMLBars<br/>
+http://talks.erikbryn.com/htmlbars/#/
+http://voidcanvas.com/what-is-htmlbars-and-how-its-better-than-handlebars/
 
 ###Social Network/ Blogs
 
